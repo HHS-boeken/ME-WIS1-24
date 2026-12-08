@@ -110,7 +110,7 @@ parts:
     - file: 3_Differentiaalrekening/Rekenregels_voor_differentieren/Rekenregels_voor_differentieren.md
       sections:
 
-      - file: 3_Differentiaalrekening/Rekenregels_voor_differentieren/De_kettingregel_aangepast.md
+      - file: 3_Differentiaalrekening/Rekenregels_voor_differentieren/De_kettingregel_3_schakels.md
         sections: 
         - file: 3_Differentiaalrekening/Rekenregels_voor_differentieren/De_kettingregel_opgaven.md
         - file: 3_Differentiaalrekening/Rekenregels_voor_differentieren/De_kettingregel_uitwerkingen.md
