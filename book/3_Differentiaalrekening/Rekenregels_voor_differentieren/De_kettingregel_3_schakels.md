@@ -1,6 +1,6 @@
-# 4.1 De kettingregel
+# 2.1 De kettingregel
 
-````{admonition} Theorie
+::::{admonition} Theorie
 :class: tip, dropdown open
 
 De **kettingregel** wordt gebruikt bij het differentiëren van een functie die bestaat uit een **functie van een functie**.
@@ -37,9 +37,9 @@ $$
 
 Bij het toepassen van de kettingregel differentieer je iedere functie afzonderlijk en vermenigvuldig je vervolgens de afgeleiden van alle schakels met elkaar.
 
-````
+::::
 
-## 4.1.1 De kettingregel - Machtsfuncties
+## 2.1.1 De kettingregel - Machtsfuncties
 
 ```{admonition} Voorbeeld 1: kettingregel
 :class: dropdown
@@ -205,9 +205,9 @@ $$
 ```
 ````
 
-## 4.1.2 De kettingregel - Goniometrische functies
+## 2.1.2 De kettingregel - Goniometrische functies
 
-```{admonition} Voorbeeld 1: kettingregel
+```{admonition} Voorbeeld 2: kettingregel
 :class: dropdown
 
 Bereken de afgeleide van de volgende functie:
@@ -252,7 +252,7 @@ $$
 
 ```
 
-````{admonition} Oefening 1
+````{admonition} Oefening 3
 :class: important, dropdown
 
 Bereken de afgeleide van de volgende functie:
@@ -305,7 +305,7 @@ $$
 ```
 ````
 
-````{admonition} Oefening 2
+````{admonition} Oefening 4
 :class: important, dropdown
 
 Bereken de afgeleide van de volgende functie:
@@ -367,9 +367,9 @@ $$
 ```
 ````
 
-## 4.1.3 De kettingregel - Exponentiële functies
+## 2.1.3 De kettingregel - Exponentiële functies
 
-```{admonition} Voorbeeld 1: kettingregel
+```{admonition} Voorbeeld 3: kettingregel
 :class: dropdown
 
 Bereken de afgeleide van de volgende functie:
@@ -414,7 +414,7 @@ $$
 
 ```
 
-````{admonition} Oefening 1
+````{admonition} Oefening 5
 :class: important, dropdown
 
 Bereken de afgeleide van de volgende functie:
@@ -467,7 +467,7 @@ $$
 ```
 ````
 
-````{admonition} Oefening 2
+````{admonition} Oefening 6
 :class: important, dropdown
 
 Bereken de afgeleide van de volgende functie:
@@ -530,9 +530,9 @@ $$
 ```
 ````
 
-## 4.1.4 De kettingregel - Logaritmische functies
+## 2.1.4 De kettingregel - Logaritmische functies
 
-```{admonition} Voorbeeld 1: kettingregel
+```{admonition} Voorbeeld 4: kettingregel
 :class: dropdown
 
 Bereken de afgeleide van de volgende functie:
@@ -579,7 +579,7 @@ Dit geldt voor het domein van de oorspronkelijke functie, dus $x> -\dfrac{2}{5}$
 
 ```
 
-````{admonition} Oefening 1
+````{admonition} Oefening 7
 :class: important, dropdown
 
 Bereken de afgeleide van de volgende functie:
@@ -633,7 +633,7 @@ $$
 ```
 ````
 
-````{admonition} Oefening 2
+````{admonition} Oefening 8
 :class: important, dropdown
 
 Bereken de afgeleide van de volgende functie:
