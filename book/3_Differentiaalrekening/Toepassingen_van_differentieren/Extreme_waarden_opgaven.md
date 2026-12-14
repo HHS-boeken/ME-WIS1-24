@@ -1,8 +1,8 @@
-# 3.1 Opgaven
+# 4.1 Opgaven
 
 <hr style="border:2px solid #9EA700">
 
-## Opgave 3.1.1a
+## Opgave 4.1.1a
 
 Gegeven is de functie:
 
@@ -14,7 +14,7 @@ Bepaal met behulp van de afgeleide en een tekenschema alle lokale minima en maxi
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 3.1.1b
+## Opgave 4.1.1b
 
 Gegeven is de functie:
 
@@ -26,7 +26,7 @@ Bepaal met behulp van de afgeleide en een tekenschema alle lokale minima en maxi
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 3.1.1c
+## Opgave 4.1.1c
 
 Gegeven is de functie:
 
@@ -38,7 +38,7 @@ Bepaal met behulp van de afgeleide en een tekenschema alle lokale minima en maxi
 
 <hr style="border:2px solid #9EA700">
 
-## Opgave 3.1.1d
+## Opgave 4.1.1d
 
 Gegeven is de functie:
 
@@ -50,7 +50,7 @@ Bepaal met behulp van de afgeleide en een tekenschema alle lokale minima en maxi
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 3.1.1e
+## Opgave 4.1.1e
 
 Gegeven is de functie:
 
@@ -62,7 +62,7 @@ Bepaal met behulp van de afgeleide en een tekenschema alle lokale minima en maxi
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 3.1.1f
+## Opgave 4.1.1f
 
 Gegeven is de functie:
 
@@ -74,7 +74,7 @@ Bepaal met behulp van de afgeleide en een tekenschema alle lokale minima en maxi
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 3.1.1g
+## Opgave 4.1.1g
 
 Gegeven is de functie:
 
@@ -86,7 +86,7 @@ Bepaal met behulp van de afgeleide en een tekenschema alle lokale minima en maxi
 
 <hr style="border:2px solid #9EA700">
 
-## Opgave 3.1.1h
+## Opgave 4.1.1h
 
 Gegeven is de functie:
 
@@ -98,7 +98,7 @@ Bepaal met behulp van de afgeleide en een tekenschema alle lokale minima en maxi
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 3.1.1i
+## Opgave 4.1.1i
 
 Gegeven is de functie:
 
@@ -110,7 +110,7 @@ Bepaal met behulp van de afgeleide en een tekenschema alle lokale minima en maxi
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 3.1.1j
+## Opgave 4.1.1j
 
 Gegeven is de functie:
 

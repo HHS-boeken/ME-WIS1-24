@@ -1,9 +1,8 @@
-
-## 4.2 Opgaven
+# 4.2 Opgaven
 
 <hr style="border:2px solid #9EA700">
 
-### Opgave 4.2a
+## Opgave 4.2a
 
 Bepaal de afgeleide van de volgende functie.
 \begin{align*}
@@ -12,7 +11,7 @@ Bepaal de afgeleide van de volgende functie.
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 4.2b
+## Opgave 4.2b
 
 Differentieer de volgende functie.
 \begin{align*}
@@ -21,7 +20,7 @@ Differentieer de volgende functie.
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 4.2c
+## Opgave 4.2c
 
 Bepaal de afgeleide van de volgende functie.
 \begin{align*}
@@ -30,14 +29,14 @@ Bepaal de afgeleide van de volgende functie.
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 4.2d
+## Opgave 4.2d
 
 Differentieer de volgende functie.
 \begin{align*}
  p(x) = (e^x + x^2)(\cos x)
 \end{align*}
 
-### Opgave 4.2e
+## Opgave 4.2e
 
 <hr style="border:1px solid #9EA700">
 
@@ -48,7 +47,7 @@ Bepaal de afgeleide van de volgende functie.
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 4.2f
+## Opgave 4.2f
 
 Bereken de afgeleide van de volgende functie met de productregel.
 \begin{align*}
@@ -57,7 +56,7 @@ Bereken de afgeleide van de volgende functie met de productregel.
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 4.2g
+## Opgave 4.2g
 
 Differentieer de volgende functie en schrijf het resultaat zo eenvoudig mogelijk.
 \begin{align*}
@@ -66,7 +65,7 @@ Differentieer de volgende functie en schrijf het resultaat zo eenvoudig mogelijk
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 4.2h
+## Opgave 4.2h
 
 Bereken de afgeleide van:
 \begin{align*}
@@ -75,7 +74,7 @@ Bereken de afgeleide van:
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 4.2i
+## Opgave 4.2i
 
 Bereken de afgeleide van de functie:
 \begin{align*}
@@ -84,7 +83,7 @@ Bereken de afgeleide van de functie:
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 4.2.1j
+## Opgave 4.2.1j
 
 Bereken de afgeleide van de functie:
 \begin{align*}
@@ -93,7 +92,7 @@ Bereken de afgeleide van de functie:
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 4.2.1k
+## Opgave 4.2.1k
 
 Bereken de afgeleide van de volgende functie.
 \begin{align*}
@@ -102,7 +101,7 @@ Bereken de afgeleide van de volgende functie.
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 4.2l
+## Opgave 4.2l
 
 Differentieer de volgende functie, die relevant is voor trillingsanalyse.
 \begin{align*}
@@ -111,7 +110,7 @@ Differentieer de volgende functie, die relevant is voor trillingsanalyse.
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 4.2m
+## Opgave 4.2m
 
 Bereken de afgeleide van de volgende functie.
 \begin{align*}
@@ -120,7 +119,7 @@ Bereken de afgeleide van de volgende functie.
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 4.2n
+## Opgave 4.2n
 
 Differentieer de volgende functie.
 \begin{align*}
@@ -129,7 +128,7 @@ Differentieer de volgende functie.
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 4.2o
+## Opgave 4.2o
 
 Differentieer:
 \begin{align*}

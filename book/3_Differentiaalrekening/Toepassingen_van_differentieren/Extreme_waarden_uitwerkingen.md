@@ -1,8 +1,8 @@
-# 3.1 Uitwerkingen
+# 4.1 Uitwerkingen
 
 <hr style="border:2px solid #9EA700">
 
-## Opgave 3.1.1a
+## Opgave 4.1.1a
 
 ::::{admonition} Antwoord
 :class: important, dropdown
@@ -91,7 +91,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 3.1.1b
+## Opgave 4.1.1b
 
 ::::{admonition} Antwoord
 :class: important, dropdown
@@ -180,7 +180,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 3.1.1c
+## Opgave 4.1.1c
 
 ::::{admonition} Antwoord
 :class: important, dropdown
@@ -269,7 +269,7 @@ $$
 
 <hr style="border:2px solid #9EA700">
 
-## Opgave 3.1.1d
+## Opgave 4.1.1d
 
 ::::{admonition} Antwoord
 :class: important, dropdown
@@ -376,7 +376,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 3.1.1e
+## Opgave 4.1.1e
 
 ::::{admonition} Antwoord
 :class: important, dropdown
@@ -465,7 +465,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 3.1.1f
+## Opgave 4.1.1f
 
 ::::{admonition} Antwoord
 :class: important, dropdown
@@ -572,7 +572,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 3.1.1g
+## Opgave 4.1.1g
 
 ::::{admonition} Antwoord
 :class: important, dropdown
@@ -628,7 +628,7 @@ Het teken van de afgeleide verandert nergens van positief naar negatief of omgek
 
 <hr style="border:2px solid #9EA700">
 
-## Opgave 3.1.1h
+## Opgave 4.1.1h
 
 ::::{admonition} Antwoord
 :class: important, dropdown
@@ -735,7 +735,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 3.1.1i
+## Opgave 4.1.1i
 
 ::::{admonition} Antwoord
 :class: important, dropdown
@@ -829,7 +829,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 3.1.1j
+## Opgave 4.1.1j
 
 ::::{admonition} Antwoord
 :class: important, dropdown

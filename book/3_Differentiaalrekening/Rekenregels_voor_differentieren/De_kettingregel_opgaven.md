@@ -1,8 +1,8 @@
-# 2.1 Opgaven
+# 3.1 Opgaven
 
 <hr style="border:2px solid #9EA700">
 
-## Opgave 2.1.1a
+## Opgave 3.1.1a
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -12,7 +12,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.1b
+## Opgave 3.1.1b
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -23,7 +23,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.1c
+## Opgave 3.1.1c
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -33,7 +33,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.1d
+## Opgave 3.1.1d
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -43,7 +43,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.1e
+## Opgave 3.1.1e
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -55,7 +55,7 @@ $$
 
 
 
-## Opgave 2.1.1f
+## Opgave 3.1.1f
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -65,7 +65,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.1g
+## Opgave 3.1.1g
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -78,7 +78,7 @@ $$
 
 
 
-## Opgave 2.1.1h
+## Opgave 3.1.1h
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -90,7 +90,7 @@ $$
 
 
 
-## Opgave 2.1.1i
+## Opgave 3.1.1i
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -100,7 +100,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.1j
+## Opgave 3.1.1j
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -110,7 +110,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.2a
+## Opgave 3.1.2a
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -120,7 +120,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.2b
+## Opgave 3.1.2b
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -130,7 +130,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.2c
+## Opgave 3.1.2c
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -140,7 +140,7 @@ $$
 
 <hr style="border:2px solid #9EA700">
 
-## Opgave 2.1.2d
+## Opgave 3.1.2d
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -150,7 +150,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.2e
+## Opgave 3.1.2e
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -160,7 +160,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.2f
+## Opgave 3.1.2f
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -170,7 +170,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.2g
+## Opgave 3.1.2g
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -180,7 +180,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.2h
+## Opgave 3.1.2h
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -190,7 +190,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.2i
+## Opgave 3.1.2i
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -200,7 +200,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.2j
+## Opgave 3.1.2j
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -210,7 +210,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.3a
+## Opgave 3.1.3a
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -220,7 +220,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.3b
+## Opgave 3.1.3b
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -230,7 +230,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.3c
+## Opgave 3.1.3c
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -240,7 +240,7 @@ $$
 
 <hr style="border:2px solid #9EA700">
 
-## Opgave 2.1.3d
+## Opgave 3.1.3d
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -250,7 +250,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.3e
+## Opgave 3.1.3e
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -260,7 +260,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.3f
+## Opgave 3.1.3f
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -270,7 +270,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.3g
+## Opgave 3.1.3g
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -280,7 +280,7 @@ $$
 
 <hr style="border:2px solid #9EA700">
 
-## Opgave 2.1.3h
+## Opgave 3.1.3h
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -290,7 +290,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.3i
+## Opgave 3.1.3i
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -300,7 +300,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.3j
+## Opgave 3.1.3j
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -310,7 +310,7 @@ $$
 
 <hr style="border:2px solid #9EA700">
 
-## Opgave 2.1.4a
+## Opgave 3.1.4a
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -320,7 +320,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.4b
+## Opgave 3.1.4b
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -330,7 +330,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.4c
+## Opgave 3.1.4c
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -340,7 +340,7 @@ $$
 
 <hr style="border:2px solid #9EA700">
 
-## Opgave 2.1.4d
+## Opgave 3.1.4d
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -350,7 +350,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.4e
+## Opgave 3.1.4e
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -360,7 +360,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.4f
+## Opgave 3.1.4f
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -370,7 +370,7 @@ $$
 
 <hr style="border:2px solid #9EA700">
 
-## Opgave 2.1.4g
+## Opgave 3.1.4g
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -380,7 +380,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.4h
+## Opgave 3.1.4h
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -390,7 +390,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.4i
+## Opgave 3.1.4i
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -400,7 +400,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 2.1.4j
+## Opgave 3.1.4j
 
 Bepaal de afgeleide van de volgende functie.
 

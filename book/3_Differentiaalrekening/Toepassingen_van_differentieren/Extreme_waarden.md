@@ -1,4 +1,4 @@
-# 3.1 Extreme waarden
+# 4.1 Extreme waarden
 
 ````{admonition} Theorie
 :class: tip, dropdown open

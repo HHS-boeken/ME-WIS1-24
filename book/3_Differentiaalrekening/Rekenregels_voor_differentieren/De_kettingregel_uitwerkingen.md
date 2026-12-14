@@ -1,8 +1,8 @@
-# 2.1 Uitwerkingen
+# 3.1 Uitwerkingen
 
 <hr style="border:2px solid #9EA700">
 
-## Opgave 2.1.1a
+## Opgave 3.1.1a
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -58,7 +58,7 @@ $$
 ```
 ````
 
-## Opgave 2.1.1b
+## Opgave 3.1.1b
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -114,7 +114,7 @@ $$
 ```
 ````
 
-## Opgave 2.1.1c
+## Opgave 3.1.1c
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -170,7 +170,7 @@ $$
 ```
 ````
 
-## Opgave 2.1.1d
+## Opgave 3.1.1d
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -226,7 +226,7 @@ $$
 ```
 ````
 
-## Opgave 2.1.1e
+## Opgave 3.1.1e
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -282,7 +282,7 @@ $$
 ```
 ````
 
-## Opgave 2.1.1f
+## Opgave 3.1.1f
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -338,7 +338,7 @@ $$
 ```
 ````
 
-## Opgave 2.1.1g
+## Opgave 3.1.1g
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -400,7 +400,7 @@ $$
 ```
 ````
 
-## Opgave 2.1.1h
+## Opgave 3.1.1h
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -464,7 +464,7 @@ $$
 ```
 ````
 
-## Opgave 2.1.1i
+## Opgave 3.1.1i
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -528,7 +528,7 @@ $$
 ```
 ````
 
-## Opgave 2.1.1j
+## Opgave 3.1.1j
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -598,7 +598,7 @@ $$
 ```
 ````
 
-## Opgave 2.1.2a
+## Opgave 3.1.2a
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -654,7 +654,7 @@ $$
 ```
 ````
 
-## Opgave 2.1.2b
+## Opgave 3.1.2b
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -710,7 +710,7 @@ $$
 ```
 ````
 
-## Opgave 2.1.2c
+## Opgave 3.1.2c
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -766,7 +766,7 @@ $$
 ```
 ````
 
-## Opgave 2.1.2d
+## Opgave 3.1.2d
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -822,7 +822,7 @@ $$
 ```
 ````
 
-## Opgave 2.1.2e
+## Opgave 3.1.2e
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -878,7 +878,7 @@ $$
 ```
 ````
 
-## Opgave 2.1.2f
+## Opgave 3.1.2f
 
 ````{admonition} Antwoord
 :class: important, dropdown
