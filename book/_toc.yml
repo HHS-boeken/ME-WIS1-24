@@ -110,6 +110,11 @@ parts:
     - file: 3_Differentiaalrekening/Differentieren/Differentieren.md
       sections:
 
+      - file: 3_Differentiaalrekening/Differentieren/goniometrische_functies_dif.md
+        sections:
+        - file: 3_Differentiaalrekening/Differentieren/goniometrische_functies_dif_opgaven.md
+        - file: 3_Differentiaalrekening/Differentieren/goniometrische_functies_dif_uitwerkingen.md
+
       - file: 3_Differentiaalrekening/Differentieren/exponentiele_functies_dif.md
         sections:
         - file: 3_Differentiaalrekening/Differentieren/exponentiele_functies_dif_opgaven.md

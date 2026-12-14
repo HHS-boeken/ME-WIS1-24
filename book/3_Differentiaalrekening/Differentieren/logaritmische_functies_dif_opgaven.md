@@ -1,8 +1,8 @@
-## 2.7 Opgaven
+# 2.7 Opgaven
 
 <hr style="border:2px solid #9EA700">
 
-### Opgave 2.7a
+## Opgave 2.7a
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -12,7 +12,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 2.7b
+## Opgave 2.7b
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -22,7 +22,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 2.7c
+## Opgave 2.7c
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -32,7 +32,7 @@ $$
 
 <hr style="border:2px solid #9EA700">
 
-### Opgave 2.7d
+## Opgave 2.7d
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -42,7 +42,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 2.7e
+## Opgave 2.7e
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -52,7 +52,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 2.7f
+## Opgave 2.7f
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -62,7 +62,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 2.7g
+## Opgave 2.7g
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -72,7 +72,7 @@ $$
 
 <hr style="border:2px solid #9EA700">
 
-### Opgave 2.7h
+## Opgave 2.7h
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -82,7 +82,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 2.7i
+## Opgave 2.7i
 
 Bepaal de afgeleide van de volgende functie.
 
@@ -92,7 +92,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 2.7j
+## Opgave 2.7j
 
 Bepaal de afgeleide van de volgende functie.
 

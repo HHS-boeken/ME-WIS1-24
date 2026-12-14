@@ -1,8 +1,8 @@
-## 2.6 Uitwerkingen
+# 2.6 Uitwerkingen
 
 <hr style="border:2px solid #9EA700">
 
-### Opgave 2.6a
+## Opgave 2.6a
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -30,7 +30,7 @@ $$
 ```
 ````
 
-### Opgave 2.6b
+## Opgave 2.6b
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -58,7 +58,7 @@ $$
 ```
 ````
 
-### Opgave 2.6c
+## Opgave 2.6c
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -86,7 +86,7 @@ $$
 ```
 ````
 
-### Opgave 2.6d
+## Opgave 2.6d
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -117,7 +117,7 @@ $$
 ```
 ````
 
-### Opgave 2.6e
+## Opgave 2.6e
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -148,7 +148,7 @@ $$
 ```
 ````
 
-### Opgave 2.6f
+## Opgave 2.6f
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -179,7 +179,7 @@ $$
 ```
 ````
 
-### Opgave 2.6g
+## Opgave 2.6g
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -210,7 +210,7 @@ $$
 ```
 ````
 
-### Opgave 2.6h
+## Opgave 2.6h
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -250,7 +250,7 @@ $$
 ```
 ````
 
-### Opgave 2.6i
+## Opgave 2.6i
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -302,7 +302,7 @@ $$
 ```
 ````
 
-### Opgave 2.6j
+## Opgave 2.6j
 
 ````{admonition} Antwoord
 :class: important, dropdown
