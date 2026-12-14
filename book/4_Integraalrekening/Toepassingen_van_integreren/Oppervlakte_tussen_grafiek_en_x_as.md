@@ -163,11 +163,11 @@ $$
 f(x)=2x+1
 $$
 
-Bereken exact de oppervlakte van het gebied dat wordt begrensd door de grafiek van $f$, de x-as en de lijnen $x=0$ en $x=3$.
+Bereken exact de oppervlakte, $A$ van het gebied dat wordt begrensd door de grafiek van $f$, de x-as en de lijnen $x=0$ en $x=3$.
 
 ![Grafiek bij voorbeeld 1 met het gevraagde gebied ingekleurd.](afbeeldingen/oppervlakte_voorbeeld_1.png)
 
-Voor $0\leq x\leq 3$ geldt $2x+1\geq 0$.
+<!-- Voor $0\leq x\leq 3$ geldt $2x+1\geq 0$. -->
 
 Stel de integraal op inclusief de grenzen, de grafiek ligt boven de x-as:
 
@@ -185,8 +185,8 @@ Grenzen invullen en vereenvoudigen geeft:
 
 $$
 \begin{aligned}
-&=\left(\left(3\right)^{2} + \left(3\right)\right)-\left(\left(0\right)^{2} + \left(0\right)\right) \\
-&=\left(12\right)-\left(0\right)
+&=\left( 3^2 + 3 \right)- \left( 0^2 + 0 \right) \\
+&=12 - 0
 \end{aligned}
 $$
 
@@ -207,21 +207,14 @@ $$
 f(x)=5x-x^2
 $$
 
-Bereken exact de oppervlakte van het gebied dat wordt begrensd door de grafiek van $f$ en de x-as.
+Bereken exact de oppervlakte, $A$ van het gebied dat wordt begrensd door de grafiek van $f$ en de x-as.
 
 ![Grafiek bij oefening 1 met het gevraagde gebied ingekleurd.](afbeeldingen/oppervlakte_oefening_1.png)
 
-:::{dropdown} Antwoord
-
-$$
-A=\frac{125}{6}
-$$
-
-:::
 
 :::{dropdown} Uitwerking
 
-Los $5x-x^2=x(5-x)=0$ op. De nulpunten zijn $x=0$ en $x=5$. Tussen deze nulpunten zijn beide factoren niet-negatief, dus $f(x)\geq 0$.
+<!-- Los $5x-x^2=x(5-x)=0$ op. De nulpunten zijn $x=0$ en $x=5$. Tussen deze nulpunten zijn beide factoren niet-negatief, dus $f(x)\geq 0$. -->
 
 Stel de integraal op inclusief de grenzen, de grafiek ligt boven de x-as:
 
@@ -239,8 +232,8 @@ Grenzen invullen en vereenvoudigen geeft:
 
 $$
 \begin{aligned}
-&=\left(- \frac{\left(5\right)^{3}}{3} + \frac{5 \left(5\right)^{2}}{2}\right)-\left(- \frac{\left(0\right)^{3}}{3} + \frac{5 \left(0\right)^{2}}{2}\right) \\
-&=\left(\frac{125}{6}\right)-\left(0\right)
+&=\left(- \frac{5^3}{3} + \frac{5 \cdot 5^2 }{2}\right)-\left(- \frac{ 0^3}{3} + \frac{5 \cdot 0^2 }{2}\right) \\
+&= \frac{125}{6} - 0
 \end{aligned}
 $$
 
@@ -263,21 +256,28 @@ $$
 f(x)=2\cos(x)-1
 $$
 
-Bereken exact de oppervlakte van het gebied dat wordt begrensd door de grafiek van $f$, de x-as en de y-as, vanaf $x=0$ tot aan het eerste positieve nulpunt van $f$.
+Bereken exact de oppervlakte van het gebied dat wordt begrensd door de grafiek van $f$, de x-as en de y-as. 
+
+<!-- vanaf $x=0$ tot aan het eerste positieve nulpunt van $f$. -->
 
 ![Grafiek bij oefening 2 met het gevraagde gebied ingekleurd.](afbeeldingen/oppervlakte_oefening_2.png)
 
-:::{dropdown} Antwoord
-
-$$
-A=- \frac{\pi}{3} + \sqrt{3}
-$$
-
-:::
 
 :::{dropdown} Uitwerking
 
-Uit $2\cos(x)-1=0$ volgt $\cos(x)=\frac12$. Het eerste positieve nulpunt is $x=\frac{\pi}{3}$. Op $[0,\frac{\pi}{3}]$ geldt $\cos(x)\geq\frac12$.
+Bepaal het snijpunt met de x-as:
+
+$$
+\begin{align*}
+f(x) &= 0 \\
+2\cos(x)-1 &= 0 \\
+2\cos(x) &= 1 \\
+\cos(x) &= \frac{1}{2}\\
+x&= \frac{1}{3}\pi
+\end{align*}
+$$
+
+<!-- Uit $2\cos(x)-1=0$ volgt $\cos(x)=\frac12$. Het eerste positieve nulpunt is $x=\frac{\pi}{3}$. Op $[0,\frac{\pi}{3}]$ geldt $\cos(x)\geq\frac12$. -->
 
 Stel de integraal op inclusief de grenzen, de grafiek ligt boven de x-as:
 
@@ -295,8 +295,8 @@ Grenzen invullen en vereenvoudigen geeft:
 
 $$
 \begin{aligned}
-&=\left(- \left(\frac{\pi}{3}\right) + 2 \sin{\left(\left(\frac{\pi}{3}\right) \right)}\right)-\left(- \left(0\right) + 2 \sin{\left(\left(0\right) \right)}\right) \\
-&=\left(- \frac{\pi}{3} + \sqrt{3}\right)-\left(0\right)
+&=\left(- \frac{\pi}{3} + 2 \sin{\left( \frac{\pi}{3} \right)}\right)- \left(- 0 + 2 \sin(0) \right) \\
+&=\left(- \frac{\pi}{3} + \sqrt{3}\right) - 0
 \end{aligned}
 $$
 
@@ -322,13 +322,13 @@ $$
 f(x)=x-4
 $$
 
-Bereken exact de oppervlakte van het gebied dat wordt begrensd door de grafiek van $f$, de x-as en de lijnen $x=0$ en $x=3$.
+Bereken exact de oppervlakte, $A$ van het gebied dat wordt begrensd door de grafiek van $f$, de x-as en de lijnen $x=0$ en $x=3$.
 
 ![Grafiek bij voorbeeld 2 met het gevraagde gebied ingekleurd.](afbeeldingen/oppervlakte_voorbeeld_2.png)
 
-Op $[0,3]$ geldt $x-4<0$.
+<!-- Op $[0,3]$ geldt $x-4<0$. -->
 
-Stel de integraal op inclusief de grenzen, de grafiek ligt onder de x-as (plaats een minteken voor de integraal):
+Stel de integraal op inclusief de grenzen, de grafiek ligt onder de x-as:
 
 $$
 A=-\int_{0}^{3}\left(x-4\right)\,\dd x
@@ -337,15 +337,15 @@ $$
 Primitiveren geeft:
 
 $$
-=-\left[\frac{x^{2}}{2} - 4 x\right]_{0}^{3}
+=-\left[\frac{x^2}{2}-4x\right]_{0}^{3}
 $$
 
 Grenzen invullen en vereenvoudigen geeft:
 
 $$
 \begin{aligned}
-&=-\Big[\left(\frac{\left(3\right)^{2}}{2} - 4 \left(3\right)\right)-\left(\frac{\left(0\right)^{2}}{2} - 4 \left(0\right)\right)\Big] \\
-&=-\Big[\left(- \frac{15}{2}\right)-\left(0\right)\Big]
+&=-\left(\frac{3^2}{2}-4\cdot3\right)+\left(\frac{0^2}{2}-4\cdot0\right) \\
+&=\frac{15}{2}+0
 \end{aligned}
 $$
 
@@ -366,23 +366,28 @@ $$
 f(x)=x^2-6x
 $$
 
-Bereken exact de oppervlakte van het gebied dat wordt begrensd door de grafiek van $f$ en de x-as.
+Bereken exact de oppervlakte, $A$ van het gebied dat wordt begrensd door de grafiek van $f$ en de x-as.
 
 ![Grafiek bij oefening 3 met het gevraagde gebied ingekleurd.](afbeeldingen/oppervlakte_oefening_3.png)
 
-:::{dropdown} Antwoord
-
-$$
-A=36
-$$
-
-:::
 
 :::{dropdown} Uitwerking
 
-Uit $x(x-6)=0$ volgen $x=0$ en $x=6$. Voor $0<x<6$ is $x>0$ en $x-6<0$, dus $f(x)<0$.
+Bepaal de snijpunten met de x-as:
 
-Stel de integraal op inclusief de grenzen, de grafiek ligt onder de x-as (plaats een minteken voor de integraal):
+$$
+\begin{align*}
+f(x) &= 0 \\
+x^2-6x &= 0 \\
+x(x-6) &= 0 \\
+x=0 &\vee x-6 = 0 \\
+x=0 &\vee x = 6 
+\end{align*}
+$$
+
+<!-- Uit $x(x-6)=0$ volgen $x=0$ en $x=6$. Voor $0<x<6$ is $x>0$ en $x-6<0$, dus $f(x)<0$. -->
+
+Stel de integraal op inclusief de grenzen, de grafiek ligt onder de x-as:
 
 $$
 A=-\int_{0}^{6}\left(x^2-6x\right)\,\dd x
@@ -391,15 +396,15 @@ $$
 Primitiveren geeft:
 
 $$
-=-\left[\frac{x^{3}}{3} - 3 x^{2}\right]_{0}^{6}
+=-\left[\frac{x^3}{3}-3x^2\right]_{0}^{6}
 $$
 
 Grenzen invullen en vereenvoudigen geeft:
 
 $$
 \begin{aligned}
-&=-\Big[\left(\frac{\left(6\right)^{3}}{3} - 3 \left(6\right)^{2}\right)-\left(\frac{\left(0\right)^{3}}{3} - 3 \left(0\right)^{2}\right)\Big] \\
-&=-\Big[\left(-36\right)-\left(0\right)\Big]
+&=-\left(\frac{6^3}{3}-3\cdot6^2\right)+\left(\frac{0^3}{3}-3\cdot0^2\right) \\
+&=36+0
 \end{aligned}
 $$
 
@@ -422,47 +427,56 @@ $$
 f(x)=e^{3x}-8
 $$
 
-Bereken exact de oppervlakte van het gebied dat wordt begrensd door de grafiek van $f$, de x-as en de y-as, vanaf $x=0$ tot aan het eerste positieve nulpunt van $f$.
+Bereken exact de oppervlakte, $A$ van het gebied dat wordt begrensd door de grafiek van $f$, de x-as en de y-as.
+
+<!-- vanaf $x=0$ tot aan het eerste positieve nulpunt van $f$. -->
 
 ![Grafiek bij oefening 4 met het gevraagde gebied ingekleurd.](afbeeldingen/oppervlakte_oefening_4.png)
 
-:::{dropdown} Antwoord
-
-$$
-A=- \frac{7}{3} + 8 \ln{\left(2 \right)}
-$$
-
-:::
-
 :::{dropdown} Uitwerking
 
-Uit $e^{3x}=8$ volgt $3x=\ln(8)$, dus $x=\ln(2)$. De exponentiële functie stijgt, zodat $f(x)\leq0$ op dit interval.
-
-Stel de integraal op inclusief de grenzen, de grafiek ligt onder de x-as (plaats een minteken voor de integraal):
+Bepaal het snijpunt met de x-as:
 
 $$
-A=-\int_{0}^{\ln{\left(2 \right)}}\left(e^{3x}-8\right)\,\dd x
+\begin{align*}
+f(x) &= 0 \\
+e^{3x} - 8 &= 0 \\
+e^{3x} &= 8 \\
+3x &= \ln(8) \\
+x &= \frac{1}{3}\ln(8) \\
+x &= \frac{1}{3}\ln(2^3) \\
+x &= \frac{1}{3} \cdot 3\ln(2) \\
+x &= \ln(2)
+\end{align*}
+$$
+
+<!-- Uit $e^{3x}=8$ volgt $3x=\ln(8)$, dus $x=\ln(2)$. De exponentiële functie stijgt, zodat $f(x)\leq0$ op dit interval. -->
+
+Stel de integraal op inclusief de grenzen, de grafiek ligt onder de x-as:
+
+$$
+A=-\int_{0}^{\ln(2)}\left(e^{3x}-8\right)\,\dd x
 $$
 
 Primitiveren geeft:
 
 $$
-=-\left[- 8 x + \frac{e^{3 x}}{3}\right]_{0}^{\ln{\left(2 \right)}}
+=-\left[-8x+\frac{e^{3x}}{3}\right]_{0}^{\ln(2)}
 $$
 
 Grenzen invullen en vereenvoudigen geeft:
 
 $$
 \begin{aligned}
-&=-\Big[\left(- 8 \left(\ln{\left(2 \right)}\right) + \frac{e^{3 \left(\ln{\left(2 \right)}\right)}}{3}\right)-\left(- 8 \left(0\right) + \frac{e^{3 \left(0\right)}}{3}\right)\Big] \\
-&=-\Big[\left(\frac{8}{3} - 8 \ln{\left(2 \right)}\right)-\left(\frac{1}{3}\right)\Big]
+&=-\left(-8\cdot\ln(2)+\frac{e^{3\ln(2)}}{3}\right)+\left(-8\cdot0+\frac{e^{3\cdot0}}{3}\right) \\
+&=8\ln(2)-\frac{8}{3}+\frac{1}{3}
 \end{aligned}
 $$
 
 Dus de oppervlakte bedraagt:
 
 $$
-A=- \frac{7}{3} + 8 \ln{\left(2 \right)}
+A=- \frac{7}{3} + 8 \ln(2)
 $$
 
 :::
@@ -486,7 +500,17 @@ Bereken exact de totale oppervlakte van het gebied dat wordt begrensd door de gr
 
 ![Grafiek bij voorbeeld 3 met het gevraagde gebied ingekleurd.](afbeeldingen/oppervlakte_voorbeeld_3.png)
 
-Uit $2-x=0$ volgt $x=2$. Op $[0,2]$ is $f(x)\geq0$ en op $[2,5]$ is $f(x)\leq0$. Splits bij $x=2$.
+Bepaal het snijpunt met de x-as:
+
+$$
+\begin{align*}
+f(x) &= 0 \\
+2-x &= 0 \\
+x &= 2
+\end{align*}
+$$
+
+Splits het interval bij $x=2$.
 
 Stel de integraal op voor deeloppervlakte $A_1$ inclusief de grenzen, de grafiek ligt boven de x-as:
 
@@ -497,15 +521,15 @@ $$
 Primitiveren geeft:
 
 $$
-=\left[- \frac{x^{2}}{2} + 2 x\right]_{0}^{2}
+=\left[-\frac{x^2}{2}+2x\right]_{0}^{2}
 $$
 
 Grenzen invullen en vereenvoudigen geeft:
 
 $$
 \begin{aligned}
-&=\left(- \frac{\left(2\right)^{2}}{2} + 2 \left(2\right)\right)-\left(- \frac{\left(0\right)^{2}}{2} + 2 \left(0\right)\right) \\
-&=\left(2\right)-\left(0\right)
+&=\left(-\frac{2^2}{2}+2\cdot2\right)-\left(-\frac{0^2}{2}+2\cdot0\right) \\
+&=2-0
 \end{aligned}
 $$
 
@@ -515,7 +539,7 @@ $$
 A_1=2
 $$
 
-Stel de integraal op voor deeloppervlakte $A_2$ inclusief de grenzen, de grafiek ligt onder de x-as (plaats een minteken voor de integraal):
+Stel de integraal op voor deeloppervlakte $A_2$ inclusief de grenzen, de grafiek ligt onder de x-as:
 
 $$
 A_2=-\int_{2}^{5}\left(2-x\right)\,\dd x
@@ -524,15 +548,15 @@ $$
 Primitiveren geeft:
 
 $$
-=-\left[- \frac{x^{2}}{2} + 2 x\right]_{2}^{5}
+=-\left[-\frac{x^2}{2}+2x\right]_{2}^{5}
 $$
 
 Grenzen invullen en vereenvoudigen geeft:
 
 $$
 \begin{aligned}
-&=-\Big[\left(- \frac{\left(5\right)^{2}}{2} + 2 \left(5\right)\right)-\left(- \frac{\left(2\right)^{2}}{2} + 2 \left(2\right)\right)\Big] \\
-&=-\Big[\left(- \frac{5}{2}\right)-\left(2\right)\Big]
+&=-\left(-\frac{5^2}{2}+2\cdot5\right)+\left(-\frac{2^2}{2}+2\cdot2\right) \\
+&=\frac{5}{2}+2
 \end{aligned}
 $$
 
@@ -545,7 +569,8 @@ $$
 De totale oppervlakte is de som van de deeloppervlakten:
 
 $$
-A=A_1+A_2=\left(2\right)+\left(\frac{9}{2}\right)=\frac{13}{2}
+A&=A_1+A_2 \\
+&=2+\frac{9}{2}
 $$
 
 Dus de oppervlakte bedraagt:
@@ -569,17 +594,20 @@ Bereken exact de totale oppervlakte van het gebied dat wordt begrensd door de gr
 
 ![Grafiek bij oefening 5 met het gevraagde gebied ingekleurd.](afbeeldingen/oppervlakte_oefening_5.png)
 
-:::{dropdown} Antwoord
-
-$$
-A=\frac{46}{3}
-$$
-
-:::
-
 :::{dropdown} Uitwerking
 
-Uit $x^2-4=0$ volgen $x=-2$ en $x=2$. Buiten deze nulpunten is $f(x)\geq0$, ertussen is $f(x)\leq0$. Splits bij beide nulpunten.
+Bepaal de snijpunten met de x-as:
+
+$$
+\begin{align*}
+f(x) &= 0 \\
+x^2-4 &= 0 \\
+x^2 &= 4 \\
+x=-2 &\vee x=2
+\end{align*}
+$$
+
+Splits het interval bij $x=-2$ en $x=2$.
 
 Stel de integraal op voor deeloppervlakte $A_1$ inclusief de grenzen, de grafiek ligt boven de x-as:
 
@@ -590,15 +618,15 @@ $$
 Primitiveren geeft:
 
 $$
-=\left[\frac{x^{3}}{3} - 4 x\right]_{-3}^{-2}
+=\left[\frac{x^3}{3}-4x\right]_{-3}^{-2}
 $$
 
 Grenzen invullen en vereenvoudigen geeft:
 
 $$
 \begin{aligned}
-&=\left(\frac{\left(-2\right)^{3}}{3} - 4 \left(-2\right)\right)-\left(\frac{\left(-3\right)^{3}}{3} - 4 \left(-3\right)\right) \\
-&=\left(\frac{16}{3}\right)-\left(3\right)
+&=\left(\frac{(-2)^3}{3}-4\cdot(-2)\right)-\left(\frac{(-3)^3}{3}-4\cdot(-3)\right) \\
+&=\frac{16}{3}-3
 \end{aligned}
 $$
 
@@ -608,7 +636,7 @@ $$
 A_1=\frac{7}{3}
 $$
 
-Stel de integraal op voor deeloppervlakte $A_2$ inclusief de grenzen, de grafiek ligt onder de x-as (plaats een minteken voor de integraal):
+Stel de integraal op voor deeloppervlakte $A_2$ inclusief de grenzen, de grafiek ligt onder de x-as:
 
 $$
 A_2=-\int_{-2}^{2}\left(x^2-4\right)\,\dd x
@@ -617,15 +645,15 @@ $$
 Primitiveren geeft:
 
 $$
-=-\left[\frac{x^{3}}{3} - 4 x\right]_{-2}^{2}
+=-\left[\frac{x^3}{3}-4x\right]_{-2}^{2}
 $$
 
 Grenzen invullen en vereenvoudigen geeft:
 
 $$
 \begin{aligned}
-&=-\Big[\left(\frac{\left(2\right)^{3}}{3} - 4 \left(2\right)\right)-\left(\frac{\left(-2\right)^{3}}{3} - 4 \left(-2\right)\right)\Big] \\
-&=-\Big[\left(- \frac{16}{3}\right)-\left(\frac{16}{3}\right)\Big]
+&=-\left(\frac{2^3}{3}-4\cdot2\right)+\left(\frac{(-2)^3}{3}-4\cdot(-2)\right) \\
+&=\frac{16}{3}+\frac{16}{3}
 \end{aligned}
 $$
 
@@ -644,15 +672,15 @@ $$
 Primitiveren geeft:
 
 $$
-=\left[\frac{x^{3}}{3} - 4 x\right]_{2}^{3}
+=\left[\frac{x^3}{3}-4x\right]_{2}^{3}
 $$
 
 Grenzen invullen en vereenvoudigen geeft:
 
 $$
 \begin{aligned}
-&=\left(\frac{\left(3\right)^{3}}{3} - 4 \left(3\right)\right)-\left(\frac{\left(2\right)^{3}}{3} - 4 \left(2\right)\right) \\
-&=\left(-3\right)-\left(- \frac{16}{3}\right)
+&=\left(\frac{3^3}{3}-4\cdot3\right)-\left(\frac{2^3}{3}-4\cdot2\right) \\
+&=-3-\left(-\frac{16}{3}\right)
 \end{aligned}
 $$
 
@@ -665,7 +693,8 @@ $$
 De totale oppervlakte is de som van de deeloppervlakten:
 
 $$
-A=A_1+A_2+A_3=\left(\frac{7}{3}\right)+\left(\frac{32}{3}\right)+\left(\frac{7}{3}\right)=\frac{46}{3}
+A&=A_1+A_2+A_3 \\
+&=\frac{7}{3}+\frac{32}{3}+\frac{7}{3}
 $$
 
 Dus de oppervlakte bedraagt:
@@ -691,19 +720,24 @@ Bereken exact de totale oppervlakte van het gebied dat wordt begrensd door de gr
 
 ![Grafiek bij oefening 6 met het gevraagde gebied ingekleurd.](afbeeldingen/oppervlakte_oefening_6.png)
 
-:::{dropdown} Antwoord
-
-$$
-A=-2 - \frac{\pi}{6} + 2 \sqrt{3}
-$$
-
-:::
-
 :::{dropdown} Uitwerking
 
-Uit $2\sin(2x)-1=0$ volgt $\sin(2x)=\frac12$. Voor $0\leq2x\leq\pi$ geeft dit $2x=\frac{\pi}{6}$ of $2x=\frac{5\pi}{6}$. Dus $x=\frac{\pi}{12}$ of $x=\frac{5\pi}{12}$. De functie is negatief, positief en daarna weer negatief.
+Bepaal de snijpunten met de x-as op het interval $[0,\frac{\pi}{2}]$:
 
-Stel de integraal op voor deeloppervlakte $A_1$ inclusief de grenzen, de grafiek ligt onder de x-as (plaats een minteken voor de integraal):
+$$
+\begin{align*}
+f(x) &= 0 \\
+2\sin(2x)-1 &= 0 \\
+2\sin(2x) &= 1 \\
+\sin(2x) &= \frac{1}{2} \\
+2x=\frac{\pi}{6} &\vee 2x=\frac{5\pi}{6} \\
+x=\frac{\pi}{12} &\vee x=\frac{5\pi}{12}
+\end{align*}
+$$
+
+Splits het interval bij $x=\frac{\pi}{12}$ en $x=\frac{5\pi}{12}$.
+
+Stel de integraal op voor deeloppervlakte $A_1$ inclusief de grenzen, de grafiek ligt onder de x-as:
 
 $$
 A_1=-\int_{0}^{\frac{\pi}{12}}\left(2\sin(2x)-1\right)\,\dd x
@@ -712,15 +746,15 @@ $$
 Primitiveren geeft:
 
 $$
-=-\left[- x - \cos{\left(2 x \right)}\right]_{0}^{\frac{\pi}{12}}
+=-\left[-x-\cos(2x)\right]_{0}^{\frac{\pi}{12}}
 $$
 
 Grenzen invullen en vereenvoudigen geeft:
 
 $$
 \begin{aligned}
-&=-\Big[\left(- \left(\frac{\pi}{12}\right) - \cos{\left(2 \left(\frac{\pi}{12}\right) \right)}\right)-\left(- \left(0\right) - \cos{\left(2 \left(0\right) \right)}\right)\Big] \\
-&=-\Big[\left(- \frac{\sqrt{3}}{2} - \frac{\pi}{12}\right)-\left(-1\right)\Big]
+&=-\left(-\frac{\pi}{12}-\cos\left(2\cdot\frac{\pi}{12}\right)\right)+\left(-0-\cos(2\cdot0)\right) \\
+&=\frac{\pi}{12}+\frac{\sqrt{3}}{2}-1
 \end{aligned}
 $$
 
@@ -739,15 +773,15 @@ $$
 Primitiveren geeft:
 
 $$
-=\left[- x - \cos{\left(2 x \right)}\right]_{\frac{\pi}{12}}^{\frac{5 \pi}{12}}
+=\left[-x-\cos(2x)\right]_{\frac{\pi}{12}}^{\frac{5 \pi}{12}}
 $$
 
 Grenzen invullen en vereenvoudigen geeft:
 
 $$
 \begin{aligned}
-&=\left(- \left(\frac{5 \pi}{12}\right) - \cos{\left(2 \left(\frac{5 \pi}{12}\right) \right)}\right)-\left(- \left(\frac{\pi}{12}\right) - \cos{\left(2 \left(\frac{\pi}{12}\right) \right)}\right) \\
-&=\left(- \frac{5 \pi}{12} + \frac{\sqrt{3}}{2}\right)-\left(- \frac{\sqrt{3}}{2} - \frac{\pi}{12}\right)
+&=\left(-\frac{5\pi}{12}-\cos\left(2\cdot\frac{5\pi}{12}\right)\right)-\left(-\frac{\pi}{12}-\cos\left(2\cdot\frac{\pi}{12}\right)\right) \\
+&=\left(-\frac{5\pi}{12}+\frac{\sqrt{3}}{2}\right)-\left(-\frac{\pi}{12}-\frac{\sqrt{3}}{2}\right)
 \end{aligned}
 $$
 
@@ -757,7 +791,7 @@ $$
 A_2=- \frac{\pi}{3} + \sqrt{3}
 $$
 
-Stel de integraal op voor deeloppervlakte $A_3$ inclusief de grenzen, de grafiek ligt onder de x-as (plaats een minteken voor de integraal):
+Stel de integraal op voor deeloppervlakte $A_3$ inclusief de grenzen, de grafiek ligt onder de x-as:
 
 $$
 A_3=-\int_{\frac{5 \pi}{12}}^{\frac{\pi}{2}}\left(2\sin(2x)-1\right)\,\dd x
@@ -766,15 +800,15 @@ $$
 Primitiveren geeft:
 
 $$
-=-\left[- x - \cos{\left(2 x \right)}\right]_{\frac{5 \pi}{12}}^{\frac{\pi}{2}}
+=-\left[-x-\cos(2x)\right]_{\frac{5 \pi}{12}}^{\frac{\pi}{2}}
 $$
 
 Grenzen invullen en vereenvoudigen geeft:
 
 $$
 \begin{aligned}
-&=-\Big[\left(- \left(\frac{\pi}{2}\right) - \cos{\left(2 \left(\frac{\pi}{2}\right) \right)}\right)-\left(- \left(\frac{5 \pi}{12}\right) - \cos{\left(2 \left(\frac{5 \pi}{12}\right) \right)}\right)\Big] \\
-&=-\Big[\left(1 - \frac{\pi}{2}\right)-\left(- \frac{5 \pi}{12} + \frac{\sqrt{3}}{2}\right)\Big]
+&=-\left(-\frac{\pi}{2}-\cos\left(2\cdot\frac{\pi}{2}\right)\right)+\left(-\frac{5\pi}{12}-\cos\left(2\cdot\frac{5\pi}{12}\right)\right) \\
+&=-1+\frac{\pi}{2}-\frac{5\pi}{12}+\frac{\sqrt{3}}{2}
 \end{aligned}
 $$
 
@@ -787,7 +821,11 @@ $$
 De totale oppervlakte is de som van de deeloppervlakten:
 
 $$
-A=A_1+A_2+A_3=\left(-1 + \frac{\pi}{12} + \frac{\sqrt{3}}{2}\right)+\left(- \frac{\pi}{3} + \sqrt{3}\right)+\left(-1 + \frac{\pi}{12} + \frac{\sqrt{3}}{2}\right)=-2 - \frac{\pi}{6} + 2 \sqrt{3}
+\begin{aligned}
+A&=A_1+A_2+A_3 \\
+&=\left(-1+\frac{\pi}{12}+\frac{\sqrt{3}}{2}\right)+\left(-\frac{\pi}{3}+\sqrt{3}\right)+\left(-1+\frac{\pi}{12}+\frac{\sqrt{3}}{2}\right) \\
+&=-2-\frac{\pi}{6}+2\sqrt{3}
+\end{aligned}
 $$
 
 Dus de oppervlakte bedraagt:
