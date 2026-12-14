@@ -1,4 +1,4 @@
-# 2.1 De kettingregel
+# 3.1 De kettingregel
 
 ::::{admonition} Theorie
 :class: tip, dropdown open
@@ -39,7 +39,7 @@ Bij het toepassen van de kettingregel differentieer je iedere functie afzonderli
 
 ::::
 
-## 2.1.1 De kettingregel - Machtsfuncties
+## 3.1.1 De kettingregel - Machtsfuncties
 
 ```{admonition} Voorbeeld 1: kettingregel
 :class: dropdown
@@ -205,7 +205,7 @@ $$
 ```
 ````
 
-## 2.1.2 De kettingregel - Goniometrische functies
+## 3.1.2 De kettingregel - Goniometrische functies
 
 ```{admonition} Voorbeeld 2: kettingregel
 :class: dropdown
@@ -367,7 +367,7 @@ $$
 ```
 ````
 
-## 2.1.3 De kettingregel - Exponentiële functies
+## 3.1.3 De kettingregel - Exponentiële functies
 
 ```{admonition} Voorbeeld 3: kettingregel
 :class: dropdown
@@ -530,7 +530,7 @@ $$
 ```
 ````
 
-## 2.1.4 De kettingregel - Logaritmische functies
+## 3.1.4 De kettingregel - Logaritmische functies
 
 ```{admonition} Voorbeeld 4: kettingregel
 :class: dropdown
