@@ -1,8 +1,8 @@
-## 2.1 Uitwerkingen
+# 3.1 Uitwerkingen
 
 <hr style="border:2px solid #9EA700">
 
-### Opgave 2.1.1a
+## Opgave 3.1.1a
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -58,7 +58,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.1b
+## Opgave 3.1.1b
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -114,7 +114,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.1c
+## Opgave 3.1.1c
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -170,7 +170,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.1d
+## Opgave 3.1.1d
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -226,7 +226,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.1e
+## Opgave 3.1.1e
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -282,7 +282,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.1f
+## Opgave 3.1.1f
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -338,7 +338,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.1g
+## Opgave 3.1.1g
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -400,7 +400,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.1h
+## Opgave 3.1.1h
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -464,7 +464,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.1i
+## Opgave 3.1.1i
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -528,7 +528,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.1j
+## Opgave 3.1.1j
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -598,7 +598,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.2a
+## Opgave 3.1.2a
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -654,7 +654,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.2b
+## Opgave 3.1.2b
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -710,7 +710,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.2c
+## Opgave 3.1.2c
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -766,7 +766,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.2d
+## Opgave 3.1.2d
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -822,7 +822,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.2e
+## Opgave 3.1.2e
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -878,7 +878,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.2f
+## Opgave 3.1.2f
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -934,7 +934,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.2g
+## Opgave 3.1.2g
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -999,7 +999,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.2h
+## Opgave 3.1.2h
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -1063,7 +1063,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.2i
+## Opgave 3.1.2i
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -1127,7 +1127,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.2j
+## Opgave 3.1.2j
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -1191,7 +1191,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.3a
+## Opgave 3.1.3a
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -1247,7 +1247,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.3b
+## Opgave 3.1.3b
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -1303,7 +1303,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.3c
+## Opgave 3.1.3c
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -1359,7 +1359,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.3d
+## Opgave 3.1.3d
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -1415,7 +1415,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.3e
+## Opgave 3.1.3e
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -1471,7 +1471,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.3f
+## Opgave 3.1.3f
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -1533,7 +1533,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.3g
+## Opgave 3.1.3g
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -1595,7 +1595,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.3h
+## Opgave 3.1.3h
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -1659,7 +1659,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.3i
+## Opgave 3.1.3i
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -1723,7 +1723,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.3j
+## Opgave 3.1.3j
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -1787,7 +1787,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.4a
+## Opgave 3.1.4a
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -1843,7 +1843,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.4b
+## Opgave 3.1.4b
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -1899,7 +1899,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.4c
+## Opgave 3.1.4c
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -1955,7 +1955,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.4d
+## Opgave 3.1.4d
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -2011,7 +2011,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.4e
+## Opgave 3.1.4e
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -2067,7 +2067,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.4f
+## Opgave 3.1.4f
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -2132,7 +2132,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.4g
+## Opgave 3.1.4g
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -2196,7 +2196,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.4h
+## Opgave 3.1.4h
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -2260,7 +2260,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.4i
+## Opgave 3.1.4i
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -2324,7 +2324,7 @@ $$
 ```
 ````
 
-### Opgave 2.1.4j
+## Opgave 3.1.4j
 
 ````{admonition} Antwoord
 :class: important, dropdown

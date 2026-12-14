@@ -1,4 +1,4 @@
-# 2.1 De kettingregel
+# 3.1 De kettingregel
 
 ````{admonition} Theorie
 :class: tip, dropdown open
@@ -21,7 +21,7 @@ Dit betekent dat je eerst de **buitenste functie differentieert** en daarna verm
 
 ````
 
-## 2.1.1 De kettingregel
+## 3.1.1 De kettingregel
 
 ```{admonition} Voorbeeld 1: ketttingregel 
 :class: dropdown

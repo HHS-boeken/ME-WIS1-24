@@ -1,8 +1,8 @@
-## 2.7 Uitwerkingen
+# 2.7 Uitwerkingen
 
 <hr style="border:2px solid #9EA700">
 
-### Opgave 2.7a
+## Opgave 2.7a
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -30,7 +30,7 @@ $$
 ```
 ````
 
-### Opgave 2.7b
+## Opgave 2.7b
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -58,7 +58,7 @@ $$
 ```
 ````
 
-### Opgave 2.7c
+## Opgave 2.7c
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -86,7 +86,7 @@ $$
 ```
 ````
 
-### Opgave 2.7d
+## Opgave 2.7d
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -117,7 +117,7 @@ $$
 ```
 ````
 
-### Opgave 2.7e
+## Opgave 2.7e
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -148,7 +148,7 @@ $$
 ```
 ````
 
-### Opgave 2.7f
+## Opgave 2.7f
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -179,7 +179,7 @@ $$
 ```
 ````
 
-### Opgave 2.7g
+## Opgave 2.7g
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -210,7 +210,7 @@ $$
 ```
 ````
 
-### Opgave 2.7h
+## Opgave 2.7h
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -241,7 +241,7 @@ $$
 ```
 ````
 
-### Opgave 2.7i
+## Opgave 2.7i
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -278,7 +278,7 @@ $$
 ```
 ````
 
-### Opgave 2.7j
+## Opgave 2.7j
 
 ````{admonition} Antwoord
 :class: important, dropdown
