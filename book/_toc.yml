@@ -163,3 +163,8 @@ parts:
         sections:
         - file: 4_Integraalrekening/Toepassingen_van_integreren/Oppervlakte_tussen_grafiek_en_x_as_opgaven.md
         - file: 4_Integraalrekening/Toepassingen_van_integreren/Oppervlakte_tussen_grafiek_en_x_as_uitwerkingen.md
+
+      - file: 4_Integraalrekening/Toepassingen_van_integreren/Oppervlakte_tussen_twee_grafieken.md
+        sections:
+        - file: 4_Integraalrekening/Toepassingen_van_integreren/Oppervlakte_tussen_twee_grafieken_opgaven.md
+        - file: 4_Integraalrekening/Toepassingen_van_integreren/Oppervlakte_tussen_twee_grafieken_uitwerkingen.md
