@@ -150,3 +150,21 @@ parts:
         sections: 
         - file: 3_Differentiaalrekening/Toepassingen_van_differentieren/Extreme_waarden_opgaven.md
         - file: 3_Differentiaalrekening/Toepassingen_van_differentieren/Extreme_waarden_uitwerkingen.md
+
+  - caption: Integraalrekening
+    chapters:
+    #- file: 4_Integraalrekening/Primitiveren/Primitiveren.md
+    #- file: 4_Integraalrekening/Integreren/Integreren.md
+
+    - file: 4_Integraalrekening/Toepassingen_van_integreren/Toepassingen_van_integreren.md
+      sections:
+
+      - file: 4_Integraalrekening/Toepassingen_van_integreren/Oppervlakte_tussen_grafiek_en_x_as.md
+        sections:
+        - file: 4_Integraalrekening/Toepassingen_van_integreren/Oppervlakte_tussen_grafiek_en_x_as_opgaven.md
+        - file: 4_Integraalrekening/Toepassingen_van_integreren/Oppervlakte_tussen_grafiek_en_x_as_uitwerkingen.md
+
+      - file: 4_Integraalrekening/Toepassingen_van_integreren/Oppervlakte_tussen_twee_grafieken.md
+        sections:
+        - file: 4_Integraalrekening/Toepassingen_van_integreren/Oppervlakte_tussen_twee_grafieken_opgaven.md
+        - file: 4_Integraalrekening/Toepassingen_van_integreren/Oppervlakte_tussen_twee_grafieken_uitwerkingen.md
