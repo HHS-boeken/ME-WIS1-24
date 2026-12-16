@@ -1,4 +1,4 @@
-# 6.1 Substitutiemethode
+# 4.1 Substitutiemethode
 
 ````{admonition} Theorie
 :class: tip, dropdown open

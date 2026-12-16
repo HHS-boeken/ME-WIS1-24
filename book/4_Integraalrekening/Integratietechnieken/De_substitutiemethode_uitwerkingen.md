@@ -1,8 +1,8 @@
-# 6.1 Uitwerkingen
+# 4.1 Uitwerkingen
 
 <hr style="border:2px solid #9EA700">
 
-## Opgave 6.1.1a
+## Opgave 4.1.1a
 
 ::::{admonition} Antwoord
 :class: important, dropdown
@@ -66,7 +66,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 6.1.1b
+## Opgave 4.1.1b
 
 ::::{admonition} Antwoord
 :class: important, dropdown
@@ -123,7 +123,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 6.1.1c
+## Opgave 4.1.1c
 
 ::::{admonition} Antwoord
 :class: important, dropdown
@@ -179,7 +179,7 @@ $$
 ::::
 <hr style="border:1px solid #9EA700">
 
-## Opgave 6.1.1d
+## Opgave 4.1.1d
 
 ::::{admonition} Antwoord
 :class: important, dropdown
@@ -236,7 +236,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 6.1.1e
+## Opgave 4.1.1e
 
 ::::{admonition} Antwoord
 :class: important, dropdown
@@ -294,7 +294,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 6.1.1f
+## Opgave 4.1.1f
 
 ::::{admonition} Antwoord
 :class: important, dropdown
@@ -352,7 +352,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 6.1.1g
+## Opgave 4.1.1g
 
 ::::{admonition} Antwoord
 :class: important, dropdown
@@ -410,7 +410,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 6.1.1h
+## Opgave 4.1.1h
 
 ::::{admonition} Antwoord
 :class: important, dropdown
@@ -468,7 +468,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 6.1.1i
+## Opgave 4.1.1i
 
 ::::{admonition} Antwoord
 :class: important, dropdown
@@ -525,7 +525,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 6.1.1j
+## Opgave 4.1.1j
 
 ::::{admonition} Antwoord
 :class: important, dropdown
@@ -582,7 +582,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 6.1.2a
+## Opgave 4.1.2a
 
 ::::{admonition} Antwoord
 :class: important, dropdown
@@ -646,7 +646,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 6.1.2b
+## Opgave 4.1.2b
 
 ::::{admonition} Antwoord
 :class: important, dropdown
@@ -710,7 +710,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 6.1.2c
+## Opgave 4.1.2c
 
 ::::{admonition} Antwoord
 :class: important, dropdown
@@ -779,7 +779,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 6.1.2d
+## Opgave 4.1.2d
 
 ::::{admonition} Antwoord
 :class: important, dropdown
@@ -836,7 +836,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 6.1.2e
+## Opgave 4.1.2e
 
 ::::{admonition} Antwoord
 :class: important, dropdown
@@ -903,7 +903,7 @@ $$
 <hr style="border:1px solid #9EA700">
 
 
-## Opgave 6.1.2f
+## Opgave 4.1.2f
 
 ::::{admonition} Antwoord
 :class: important, dropdown
@@ -968,7 +968,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 6.1.2g
+## Opgave 4.1.2g
 
 ::::{admonition} Antwoord
 :class: important, dropdown
@@ -1038,7 +1038,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 6.1.2h
+## Opgave 4.1.2h
 
 ::::{admonition} Antwoord
 :class: important, dropdown
@@ -1099,7 +1099,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 6.1.2i
+## Opgave 4.1.2i
 
 ::::{admonition} Antwoord
 :class: important, dropdown
@@ -1160,7 +1160,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-## Opgave 6.1.2j
+## Opgave 4.1.2j
 
 ::::{admonition} Antwoord
 :class: important, dropdown

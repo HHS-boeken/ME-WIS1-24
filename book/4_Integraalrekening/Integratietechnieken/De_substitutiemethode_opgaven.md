@@ -1,8 +1,8 @@
-## 6.1 Opgaven
+## 4.1 Opgaven
 
 <hr style="border:2px solid #9EA700">
 
-### Opgave 6.1.1a
+## Opgave 4.1.1a
 
 Bereken de onbepaalde integraal:
 
@@ -12,7 +12,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 6.1.1b
+## Opgave 4.1.1b
 
 Bereken de onbepaalde integraal:
 
@@ -22,7 +22,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 6.1.1c
+## Opgave 4.1.1c
 
 Bereken de onbepaalde integraal:
 
@@ -32,7 +32,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 6.1.1d
+## Opgave 4.1.1d
 
 Bereken de onbepaalde integraal:
 
@@ -42,7 +42,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 6.1.1e
+## Opgave 4.1.1e
 
 Primitiveer:
 
@@ -52,7 +52,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 6.1.1f
+## Opgave 4.1.1f
 
 Primitiveer:
 
@@ -62,7 +62,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 6.1.1g
+## Opgave 4.1.1g
 
 Primitiveer:
 
@@ -72,7 +72,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 6.1.1h
+## Opgave 4.1.1h
 
 Primitiveer:
 
@@ -82,7 +82,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 6.1.1i
+## Opgave 4.1.1i
 
 Bereken de onbepaalde integraal:
 
@@ -95,7 +95,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 6.1.1j
+## Opgave 4.1.1j
 
 Bereken de onbepaalde integraal:
 
@@ -108,7 +108,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 6.1.2a
+## Opgave 4.1.2a
 
 Bereken de onbepaalde integraal:
 
@@ -118,7 +118,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 6.1.2b
+## Opgave 4.1.2b
 
 Bereken de onbepaalde integraal:
 
@@ -128,7 +128,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 6.1.2c
+## Opgave 4.1.2c
 
 Bereken de onbepaalde integraal:
 
@@ -138,7 +138,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 6.1.2d
+## Opgave 4.1.2d
 
 Bereken de onbepaalde integraal:
 
@@ -148,7 +148,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 6.1.2e
+## Opgave 4.1.2e
 
 Bereken de onbepaalde integraal:
 
@@ -158,7 +158,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 6.1.2f
+## Opgave 4.1.2f
 
 Bereken de onbepaalde integraal:
 
@@ -168,7 +168,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 6.1.2g
+## Opgave 4.1.2g
 
 Bereken de onbepaalde integraal:
 
@@ -178,7 +178,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 6.1.2h
+## Opgave 4.1.2h
 
 Bereken de onbepaalde integraal:
 
@@ -188,7 +188,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 6.1.2i
+## Opgave 4.1.2i
 
 Bereken de onbepaalde integraal:
 
@@ -198,7 +198,7 @@ $$
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 6.1.2j
+## Opgave 4.1.2j
 
 Bereken de onbepaalde integraal:
 

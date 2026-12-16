@@ -1,8 +1,8 @@
-# 6.1 Uitwerkingen Les
+# 4.1 Uitwerkingen Les
 
 <hr style="border:2px solid #9EA700">
 
-### Opgave 1
+## Opgave 1
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -54,7 +54,7 @@ Terugsubstitueren geeft:
 
 <hr style="border:1px solid #9EA700">
 
-### Opgave 2
+## Opgave 2
 
 ````{admonition} Antwoord
 :class: important, dropdown
@@ -105,7 +105,7 @@ Terugsubstitueren geeft:
 <hr style="border:1px solid #9EA700">
 
 
-### Opgave 3
+## Opgave 3
 
 ````{admonition} Antwoord
 :class: important, dropdown

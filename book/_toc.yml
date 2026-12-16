@@ -191,12 +191,12 @@ parts:
         - file: 4_Integraalrekening/Integratietechnieken/De_substitutiemethode_opgaven_les.md
         - file: 4_Integraalrekening/Integratietechnieken/De_substitutiemethode_uitwerkingen_les.md
 
-      - file: 4_Integraalrekening/Integratietechnieken/Partieel_integreren.md
-        sections:
-        - file: 4_Integraalrekening/Integratietechnieken/Partieel_integreren_opgaven.md
-        - file: 4_Integraalrekening/Integratietechnieken/Partieel_integreren_uitwerkingen.md
+      #- file: 4_Integraalrekening/Integratietechnieken/Partieel_integreren.md
+      #  sections:
+      #  - file: 4_Integraalrekening/Integratietechnieken/Partieel_integreren_opgaven.md
+      #  - file: 4_Integraalrekening/Integratietechnieken/Partieel_integreren_uitwerkingen.md
 
-      - file: 4_Integraalrekening/Integratietechnieken/Breukensplitsen.md
-        sections:
-        - file: 4_Integraalrekening/Integratietechnieken/Breukensplitsen_opgaven.md
-        - file: 4_Integraalrekening/Integratietechnieken/Breukensplitsen_uitwerkingen.md
+      #- file: 4_Integraalrekening/Integratietechnieken/Breukensplitsen.md
+      #  sections:
+      #  - file: 4_Integraalrekening/Integratietechnieken/Breukensplitsen_opgaven.md
+      #  - file: 4_Integraalrekening/Integratietechnieken/Breukensplitsen_uitwerkingen.md
