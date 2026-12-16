@@ -154,7 +154,19 @@ parts:
   - caption: Integraalrekening
     chapters:
     #- file: 4_Integraalrekening/Primitiveren/Primitiveren.md
-    #- file: 4_Integraalrekening/Integreren/Integreren.md
+    - file: 4_Integraalrekening/Integreren/Integreren.md
+      sections:
+      - file: 4_Integraalrekening/Integreren/Riemannsommen.md
+        sections:
+        - file: 4_Integraalrekening/Integreren/Riemannsommen_opgaven.md
+        - file: 4_Integraalrekening/Integreren/Riemannsommen_uitwerkingen.md
+
+      - file: 4_Integraalrekening/Integreren/Van_Riemannsom_naar_bepaalde_integraal.md
+
+      - file: 4_Integraalrekening/Integreren/De_bepaalde_integraal_berekenen.md
+        sections:
+        - file: 4_Integraalrekening/Integreren/De_bepaalde_integraal_berekenen_opgaven.md
+        - file: 4_Integraalrekening/Integreren/De_bepaalde_integraal_berekenen_uitwerkingen.md
 
     - file: 4_Integraalrekening/Toepassingen_van_integreren/Toepassingen_van_integreren.md
       sections:
@@ -168,3 +180,23 @@ parts:
         sections:
         - file: 4_Integraalrekening/Toepassingen_van_integreren/Oppervlakte_tussen_twee_grafieken_opgaven.md
         - file: 4_Integraalrekening/Toepassingen_van_integreren/Oppervlakte_tussen_twee_grafieken_uitwerkingen.md
+
+    - file: 4_Integraalrekening/Integratietechnieken/Integratietechnieken.md
+      sections:
+
+      - file: 4_Integraalrekening/Integratietechnieken/De_substitutiemethode.md
+        sections:
+        - file: 4_Integraalrekening/Integratietechnieken/De_substitutiemethode_opgaven.md
+        - file: 4_Integraalrekening/Integratietechnieken/De_substitutiemethode_uitwerkingen.md
+        - file: 4_Integraalrekening/Integratietechnieken/De_substitutiemethode_opgaven_les.md
+        - file: 4_Integraalrekening/Integratietechnieken/De_substitutiemethode_uitwerkingen_les.md
+
+      - file: 4_Integraalrekening/Integratietechnieken/Partieel_integreren.md
+        sections:
+        - file: 4_Integraalrekening/Integratietechnieken/Partieel_integreren_opgaven.md
+        - file: 4_Integraalrekening/Integratietechnieken/Partieel_integreren_uitwerkingen.md
+
+      - file: 4_Integraalrekening/Integratietechnieken/Breukensplitsen.md
+        sections:
+        - file: 4_Integraalrekening/Integratietechnieken/Breukensplitsen_opgaven.md
+        - file: 4_Integraalrekening/Integratietechnieken/Breukensplitsen_uitwerkingen.md
